@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* White text on coloured (gradient/brand) backgrounds. Stays white in dark mode. */
+@utility text-on-accent {
+  color: #fff;
+}
+
+:root {
+  --glow-1: rgb(224 231 255 / 0.9);
+  --glow-2: rgb(250 232 255 / 0.7);
+}
+
+/*
+  Dark mode: Tailwind v4 colours are CSS variables, so we swap the neutral and
+  light-tint colours here instead of adding dark: classes everywhere.
+*/
+.dark {
+  color-scheme: dark;
+  --glow-1: rgb(49 46 129 / 0.35);
+  --glow-2: rgb(112 26 117 / 0.25);
+
+  --color-white: #121a2b;
+  --color-slate-50: #0a101d;
+  --color-slate-100: #1b2537;
+  --color-slate-200: #283347;
+  --color-slate-300: #38455c;
+  --color-slate-400: #7d8aa1;
+  --color-slate-500: #98a3b8;
+  --color-slate-600: #b6bfcd;
+  --color-slate-700: #d0d7e2;
+  --color-slate-800: #e3e8ef;
+  --color-slate-900: #f2f5f9;
+
+  --color-indigo-50: #1d2049;
+  --color-indigo-100: #262a5e;
+  --color-indigo-200: #2e2b6e;
+  --color-indigo-600: #8b93ff;
+  --color-indigo-700: #a9b4ff;
+
+  --color-emerald-50: #0d2a21;
+  --color-emerald-700: #6ee7b7;
+  --color-orange-50: #2e1c0c;
+  --color-orange-700: #fdba74;
+  --color-blue-50: #0e2140;
+  --color-blue-700: #93c5fd;
+  --color-green-50: #0c2a17;
+  --color-green-700: #86efac;
+  --color-amber-50: #2c2208;
+  --color-amber-700: #fcd34d;
+  --color-red-50: #2d1316;
+  --color-red-200: #5c2227;
+  --color-red-600: #f87171;
+  --color-red-700: #fca5a5;
+}
+
+body {
+  @apply min-h-screen bg-slate-50 font-sans text-slate-800 antialiased;
+  background-image:
+    radial-gradient(60rem 30rem at 10% -10%, var(--glow-1), transparent 60%),
+    radial-gradient(50rem 25rem at 100% 0%, var(--glow-2), transparent 60%);
+  background-attachment: fixed;
+}
+
+.urdu {
+  font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
+  line-height: 2.2;
+}
+
+/* Shimmer for loading skeletons */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+.skeleton {
+  @apply relative overflow-hidden rounded-md bg-slate-200/80;
+}
+.skeleton::after {
+  content: "";
+  @apply absolute inset-0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.25), transparent);
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-up {
+  animation: fade-up 0.35s ease-out both;
+}

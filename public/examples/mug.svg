@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f3ee"/>
+      <stop offset="1" stop-color="#ebe5dc"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9c4a2c"/>
+      <stop offset="0.35" stop-color="#c96a43"/>
+      <stop offset="0.6" stop-color="#d8805a"/>
+      <stop offset="1" stop-color="#8e3f24"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7a341d"/>
+      <stop offset="1" stop-color="#5e2714"/>
+    </linearGradient>
+    <linearGradient id="glaze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe6d6"/>
+      <stop offset="1" stop-color="#d9ccb5"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="url(#bg)"/>
+  <ellipse cx="500" cy="790" rx="280" ry="40" fill="url(#shadow)"/>
+  <!-- handle -->
+  <path d="M690 400 C820 400 830 640 690 650" fill="none" stroke="#a9512f" stroke-width="46" stroke-linecap="round"/>
+  <path d="M690 400 C820 400 830 640 690 650" fill="none" stroke="#c96a43" stroke-width="22" stroke-linecap="round" opacity="0.6"/>
+  <!-- body -->
+  <path d="M300 320 L700 320 L680 740 Q675 780 635 780 L365 780 Q325 780 320 740 Z" fill="url(#body)"/>
+  <!-- cream glaze dip at the top -->
+  <path d="M300 320 L700 320 L694 450 Q650 470 610 440 Q570 480 520 445 Q470 485 430 448 Q385 478 345 445 Q320 465 306 450 Z" fill="url(#glaze)"/>
+  <!-- rim -->
+  <ellipse cx="500" cy="320" rx="200" ry="34" fill="url(#rim)"/>
+  <ellipse cx="500" cy="316" rx="186" ry="26" fill="#3b1a0e"/>
+  <!-- highlight -->
+  <path d="M380 470 Q372 600 390 740" stroke="#fff" stroke-opacity="0.18" stroke-width="18" fill="none" stroke-linecap="round"/>
+</svg>

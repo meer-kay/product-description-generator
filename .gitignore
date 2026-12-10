@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.*
+
+# Next.js build output
+.next
+out
+build
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets: never commit API keys (.env.local.example is the safe template)
+.env
+.env*.local
+*.pem
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Deployment
+.vercel
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Test coverage
+coverage
+
+# Claude Code local settings
+.claude/settings.local.json
